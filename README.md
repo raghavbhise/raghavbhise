@@ -2,9 +2,9 @@
 
 # Raghav Anil Bhise
 
-**B.Tech Computer Science (AI & Machine Learning) Student** · **Pune, India**[cite: 1]
+**B.Tech Computer Science (AI & Machine Learning) Student** · **Pune, India**
 
-Machine Learning · Generative AI · NLP · Software Development[cite: 1]
+Machine Learning · Generative AI · NLP · Software Development
 
 <p>
   <a href="mailto:bhiseraghav@gmail.com">
@@ -28,7 +28,7 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
 ## About Me
 
 <p>
-  I am a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning at Vishwakarma Institute of Information Technology, Pune (CGPA: 8.46)[cite: 1]. I am passionate about building data-driven solutions across Machine Learning, Generative AI, Natural Language Processing, and Software Development, backed by hands-on internship experience, practical AI engineering, and published agricultural AI research[cite: 1].
+  I am a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning at Vishwakarma Institute of Information Technology, Pune (CGPA: 8.46). I am passionate about building data-driven solutions across Machine Learning, Generative AI, Natural Language Processing, and Software Development, backed by hands-on internship experience, practical AI engineering, and published agricultural AI research.
 </p>
 
 ---
@@ -63,8 +63,8 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
   </tr>
 </table>
 
-<p><strong>Core Strengths:</strong> Communication · Leadership · Teamwork · Problem Solving · Critical Thinking · Adaptability · Time Management · Decision Making[cite: 1]</p>
-<p><strong>Languages Spoken:</strong> English · Hindi · Marathi[cite: 1]</p>
+<p><strong>Core Strengths:</strong> Communication · Leadership · Teamwork · Problem Solving · Critical Thinking · Adaptability · Time Management · Decision Making</p>
+<p><strong>Languages Spoken:</strong> English · Hindi · Marathi</p>
 
 ---
 
@@ -76,8 +76,8 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
       <strong>Project Intern (Part-time)</strong> · <a href="https://github.com/raghavbhise/Insurance-Broking-Software">SimpleSight Solutions Pvt. Ltd.</a><br/>
       <sub><em>Aug 2025 – Apr 2026 · Hybrid, Pune</em></sub>
       <ul>
-        <li>Developed a machine learning-based insurance analytics system that enhanced lead conversion scoring and improved churn prediction[cite: 1].</li>
-        <li>Streamlined business reporting using <strong>PostgreSQL (Supabase)</strong> and <strong>FlutterFlow</strong> for clear, accessible insights[cite: 1].</li>
+        <li>Developed a machine learning-based insurance analytics system that enhanced lead conversion scoring and improved churn prediction.</li>
+        <li>Streamlined business reporting using <strong>PostgreSQL (Supabase)</strong> and <strong>FlutterFlow</strong> for clear, accessible insights.</li>
       </ul>
     </td>
   </tr>
@@ -86,8 +86,8 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
       <strong>Training Participant – Python Programming (Trainee)</strong> · Internshala Trainings<br/>
       <sub><em>Dec 2024 – Jan 2025 · Remote</em></sub>
       <ul>
-        <li>Completed Python training covering Object-Oriented Programming (OOP), <strong>SQLite</strong> integration, <strong>PyQt</strong> GUI development, and AI-assisted coding workflows[cite: 1].</li>
-        <li>Built practical applications strengthening problem-solving and software design skills[cite: 1].</li>
+        <li>Completed Python training covering Object-Oriented Programming (OOP), <strong>SQLite</strong> integration, <strong>PyQt</strong> GUI development, and AI-assisted coding workflows.</li>
+        <li>Built practical applications strengthening problem-solving and software design skills.</li>
       </ul>
     </td>
   </tr>
@@ -103,7 +103,7 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
       <h3>Multi-Document RAG Chatbot (Flowise)</h3>
       <sub><em>Apr 2026 · Role: Developer</em></sub>
       <p>
-        Built a Retrieval-Augmented Generation (RAG) chatbot in <strong>Flowise</strong> with document chunking, <strong>Hugging Face</strong> embeddings, and <strong>Groq's Llama 3.1 8B Instant</strong> to deliver accurate, context-aware answers across PDF, Word, and PowerPoint files[cite: 1].
+        Built a Retrieval-Augmented Generation (RAG) chatbot in <strong>Flowise</strong> with document chunking, <strong>Hugging Face</strong> embeddings, and <strong>Groq's Llama 3.1 8B Instant</strong> to deliver accurate, context-aware answers across PDF, Word, and PowerPoint files.
       </p>
       <a href="https://github.com/raghavbhise/Multi-Document-RAG-Chatbot-using-Flowise"><code>View on GitHub →</code></a>
     </td>
@@ -111,7 +111,7 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
       <h3>Betel Leaf Classification (Model Comparison)</h3>
       <sub><em>Jul 2025 – Feb 2026 · Role: Researcher</em></sub>
       <p>
-        Evaluated and compared four transfer learning architectures—<strong>ResNet50V2</strong>, <strong>MobileNetV2</strong>, <strong>DenseNet121</strong>, and <strong>EfficientNetB0</strong>—for 3-class betel leaf image classification using <strong>TensorFlow/Keras</strong>, analyzing accuracy, precision, recall, F1-score, and confusion matrices[cite: 1].
+        Evaluated and compared four transfer learning architectures—<strong>ResNet50V2</strong>, <strong>MobileNetV2</strong>, <strong>DenseNet121</strong>, and <strong>EfficientNetB0</strong>—for 3-class betel leaf image classification using <strong>TensorFlow/Keras</strong>, analyzing accuracy, precision, recall, F1-score, and confusion matrices.
       </p>
       <a href="https://github.com/raghavbhise/PriBeL-Net"><code>View on GitHub →</code></a>
     </td>
@@ -123,12 +123,12 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
 ## Research &amp; Publications
 
 <details open>
-  <summary><strong>PriBeL-Net: Extending betel leaf dataset with CNN-based image classification</strong> — <em>MethodsX</em> (Feb 2026)[cite: 1]</summary>
+  <summary><strong>PriBeL-Net: Extending betel leaf dataset with CNN-based image classification</strong> — <em>MethodsX</em> (Feb 2026)</summary>
   <br/>
   <ul>
-    <li><strong>Background:</strong> Betel leaf quality suffers from diseases and drying, with limited public datasets for automated classification[cite: 1].</li>
-    <li><strong>Purpose:</strong> Build an AI classification pipeline and benchmark deep learning models for accuracy[cite: 1].</li>
-    <li><strong>Work &amp; Results:</strong> Created a custom dataset and evaluated four transfer learning models, with <strong>DenseNet121</strong> achieving the strongest overall performance[cite: 1].</li>
+    <li><strong>Background:</strong> Betel leaf quality suffers from diseases and drying, with limited public datasets for automated classification.</li>
+    <li><strong>Purpose:</strong> Build an AI classification pipeline and benchmark deep learning models for accuracy.</li>
+    <li><strong>Work &amp; Results:</strong> Created a custom dataset and evaluated four transfer learning models, with <strong>DenseNet121</strong> achieving the strongest overall performance.</li>
   </ul>
   <a href="https://www.sciencedirect.com/science/article/pii/S2215016126000452?via%3Dihub"><code>Read Paper →</code></a>
 </details>
@@ -136,12 +136,12 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
 <br/>
 
 <details open>
-  <summary><strong>PriBeL: A primary betel leaf dataset from field and controlled environment</strong> — <em>Data in Brief</em> (May 2025)[cite: 1]</summary>
+  <summary><strong>PriBeL: A primary betel leaf dataset from field and controlled environment</strong> — <em>Data in Brief</em> (May 2025)</summary>
   <br/>
   <ul>
-    <li><strong>Background:</strong> Limited standardized image datasets exist for automated betel leaf analysis[cite: 1].</li>
-    <li><strong>Purpose:</strong> Establish a structured dataset covering <em>Healthy</em>, <em>Diseased</em>, and <em>Dried</em> betel leaves[cite: 1].</li>
-    <li><strong>Work Done:</strong> Curated <strong>1,800 labeled images</strong> across field and controlled conditions for AI and agricultural research[cite: 1].</li>
+    <li><strong>Background:</strong> Limited standardized image datasets exist for automated betel leaf analysis.</li>
+    <li><strong>Purpose:</strong> Establish a structured dataset covering <em>Healthy</em>, <em>Diseased</em>, and <em>Dried</em> betel leaves.</li>
+    <li><strong>Work Done:</strong> Curated <strong>1,800 labeled images</strong> across field and controlled conditions for AI and agricultural research.</li>
   </ul>
   <a href="https://www.sciencedirect.com/science/article/pii/S2352340925004044"><code>Read Paper →</code></a>
 </details>
@@ -150,15 +150,15 @@ Machine Learning · Generative AI · NLP · Software Development[cite: 1]
 
 ## Education &amp; Certifications
 
-* **B.Tech in Computer Science (AI &amp; ML)** — *Vishwakarma Institute of Information Technology, Pune* (Aug 2023 – May 2027) · **CGPA: 8.46**[cite: 1]
-* **Higher Secondary Education (PCM + Computer Science)** — *SMT - Susheela Bahudhani JR. College, Pune* (Jun 2021 – Mar 2023)[cite: 1]
+* **B.Tech in Computer Science (AI &amp; ML)** — *Vishwakarma Institute of Information Technology, Pune* (Aug 2023 – May 2027) · **CGPA: 8.46**
+* **Higher Secondary Education (PCM + Computer Science)** — *SMT - Susheela Bahudhani JR. College, Pune* (Jun 2021 – Mar 2023)
 
 <details>
   <summary><strong>Certifications</strong></summary>
   <ul>
-    <li>Prompt Engineering with ChatGPT[cite: 1]</li>
-    <li>Machine Learning – Linear Regression[cite: 1]</li>
-    <li>Programming with Python – Internshala Trainings[cite: 1]</li>
-    <li>CNA – Introduction to Data Science[cite: 1]</li>
+    <li>Prompt Engineering with ChatGPT</li>
+    <li>Machine Learning – Linear Regression</li>
+    <li>Programming with Python – Internshala Trainings</li>
+    <li>CNA – Introduction to Data Science</li>
   </ul>
 </details>
